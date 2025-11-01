@@ -1,0 +1,73 @@
+{
+  "field1": {
+    "pos": [
+      380,
+      260
+    ],
+    "box_width": 720,
+    "font": "Assistant",
+    "font_size": 100,
+    "min_font_size": 40,
+    "bold": true,
+    "italic": false,
+    "fill": "#a89b82",
+    "align": "center",
+    "glow": {
+      "enabled": true,
+      "color": "#000000",
+      "opacity": 0.2,
+      "radius": 6
+    },
+    "sample_text": "ארז חבני"
+  },
+  "field2": {
+    "pos": [
+      400,
+      399
+    ],
+    "margins": {
+      "left": 36,
+      "right": 36,
+      "top": 36,
+      "bottom": 36
+    },
+    "font": "Assistant Light",
+    "font_size": 28,
+    "bold": true,
+    "italic": false,
+    "fill": "#000000",
+    "align": "center",
+    "glow": {
+      "enabled": false,
+      "color": "#000000",
+      "opacity": 0.4,
+      "radius": 6
+    },
+    "sample_text": "סיים בהצלחה\nקורס ניהול רשתות ואבטחת מידע\nניהול פדגוגי יונתן גויכמן\n\nבהיקף של 170 שעות לימוד אקדמיות\nכולל פרוייקט גמר\n\nבין התאריכים 19/06/24-/20/11/24\nחשון התשפ\"ה | נובמבר 2024"
+  },
+  "field3": {
+    "pos": [
+      650,
+      1030
+    ],
+    "margins": {
+      "left": 36,
+      "right": 36,
+      "top": 36,
+      "bottom": 36
+    },
+    "font": "Arial",
+    "font_size": 100,
+    "bold": false,
+    "italic": false,
+    "fill": "black",
+    "align": "center",
+    "glow": {
+      "enabled": false,
+      "color": "#000000",
+      "opacity": 0.4,
+      "radius": 6
+    },
+    "sample_text": "123456"
+  }
+}
